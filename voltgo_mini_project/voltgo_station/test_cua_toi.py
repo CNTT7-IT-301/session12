@@ -1,8 +1,25 @@
-"""Bộ test tham khảo AI-0, không phải bài tự viết của sinh viên."""
+"""Test tự viết (Phần 1, yêu cầu FR-04 trong SRS). Chạy: python -m pytest -q test_cua_toi.py
+Viết ít nhất 6 hàm test cho ctdl.py và lich_sac.py, mỗi hàm tập trung vào một trường hợp biên.
+Không dùng pytest.raises: kiểm tra ngoại lệ bằng try/except như hàm mẫu dưới đây.
+"""
 from ctdl import LinkedQueue, LinkedStack
 from lich_sac import LichSac
 
 
+def test_mau_dequeue_hang_rong_bao_loi():
+    # Hàm mẫu: được giữ lại và tính vào số test của bạn.
+    q = LinkedQueue()
+    try:
+        q.dequeue()
+    except IndexError as loi:
+        assert str(loi) == "hàng đợi rỗng"
+    else:
+        assert False, "dequeue hàng rỗng phải báo IndexError"
+
+
+# Viết thêm các hàm test_... của bạn bên dưới.
+
+# Các kiểm thử minh hoạ do AI hỗ trợ.
 def test_queue_rong():
     q = LinkedQueue()
     assert q.is_empty() and q.size() == 0

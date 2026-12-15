@@ -2,9 +2,9 @@
 
 > Tài liệu tham khảo do ChatGPT hỗ trợ, bao gồm cả ví dụ nhóm AI-0. Không dùng thay cho phần sinh viên phải tự viết.
 
-- **Họ tên:** (sinh viên tự điền)
-- **Lớp:** (sinh viên tự điền)
-- **Link repository:** (chưa tạo)
+- **Họ tên:** Nguyễn Thành Tài
+- **Lớp:** CNTT7
+- **Link repository:** https://github.com/CNTT7-IT-301/session12.git
 - **Máy đo:** Windows 11, Intel64 Family 6 Model 186 Stepping 2, Python 3.14.5.
 
 ## 1. Lựa chọn cấu trúc dữ liệu
@@ -48,11 +48,11 @@ Kết quả chạy trực tiếp trên máy ở thời điểm xây dựng bản
 
 | n | list.pop(0) (ms) | LinkedQueue (ms) | deque (ms) |
 |---:|---:|---:|---:|
-| 20000 | 150.7 | 9.5 | 5.5 |
-| 40000 | 649.2 | 20.0 | 5.1 |
-| 80000 | 2637.3 | 42.3 | 10.4 |
+| 20000 | 124.8 | 9.5 | 2.2 |
+| 40000 | 527.0 | 19.9 | 4.4 |
+| 80000 | 2118.7 | 36.4 | 8.4 |
 
-Khi n gấp đôi, list tăng xấp xỉ 4,3 và 4,1 lần do phải dồn phần tử sau mỗi lần pop(0). LinkedQueue tăng khoảng 2,1 lần ở cả hai bước vì mỗi lần dequeue O(1). Deque tăng khoảng 0,9 và 2,0 lần: số đo nhỏ dễ chịu nhiễu hệ thống; về lý thuyết tổng thời gian tuyến tính. Nếu không có yêu cầu tự cài, deque phù hợp hàng đợi thực tế; trong VoltGo dùng LinkedQueue cho hai hàng chờ theo đề và deque cho lịch sử 5 xe.
+Lần chạy chức năng 10 ngày 15/12/2026 cho thấy khi n tăng gấp đôi, thời gian của list tăng 4,22 rồi 4,02 lần. Tổng số lần dịch phần tử là (n−1) + … + 1 = n(n−1)/2, tức O(n²). LinkedQueue tăng 2,09 rồi 1,83 lần, deque tăng 2,00 rồi 1,91 lần. Mỗi lần lấy đầu của hai cấu trúc này mất O(1), nên lấy hết mất O(n). Deque nhanh nhất trong lần đo này. Mỗi phép đo chỉ chạy một lần nên tải máy có thể ảnh hưởng đáng kể. Ở lần đo trực tiếp trước đó, list với 20.000 phần tử mất tới 1.083 ms.
 
 ## 4. Phân tích mã do AI sinh
 

@@ -11,7 +11,7 @@
 ## Hướng dẫn dùng bản tham khảo
 
 Bản này do ChatGPT hỗ trợ để học và đối chiếu. Không nhận là mã AI-0 tự làm.
-Tệp test_cua_toi.py gốc bị lỗi nén; đã dựng lại 10 test theo FR-04.
+Đã khôi phục hàm test mẫu và thêm 10 test minh họa do AI hỗ trợ.
 Các tệp còn lại giữ nguyên tên, chữ ký hàm, các hàm có sẵn và bộ test công khai.
 
 Mở terminal tại voltgo_mini_project/voltgo_station:

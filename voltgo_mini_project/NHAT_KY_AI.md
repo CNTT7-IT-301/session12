@@ -7,6 +7,9 @@
 | STT | Công cụ | Link chia sẻ | Phạm vi |
 |---|---|---|---|
 | 1 | ChatGPT | Chưa có link chia sẻ; sinh viên có thể tạo từ cuộc trò chuyện hiện tại | Bản minh hoạ FR-01–FR-11, test, phân tích và tài liệu |
+| 2 | ChatGPT, 15/12/2026 | Chưa có liên kết chia sẻ | Đối chiếu bản tham khảo với SRS, chạy lại kiểm thử, cập nhật số đo và tách nhóm B |
+
+Đã thử menu từ 0 đến 10 trong cùng một phiên. Sau khi nhập sai biển số, đặt trùng lịch và nhập abc cho kWh, chương trình vẫn nhận lệnh. Nhập 35 kWh cho kết quả 137.500đ.
 
 ## 2. Giữ – sửa – loại bỏ
 
@@ -24,3 +27,5 @@
 - Thử các mốc tiền 0, 10, 11, 30, 31, 35 kWh và bảng giá riêng.
 - Đã chạy python -m pytest -q: 19 passed (9 test công khai + 10 test biên tham khảo). Bộ test ẩn của giảng viên không có nên chưa thể xác nhận kết quả chấm.
 - File test_cua_toi.py trong ZIP gốc bị lỗi giải nén; bản minh hoạ này dựng lại theo FR-04.
+
+Lần kiểm tra sau khi phục hồi mẫu gốc đã giữ lại hàm test mẫu cùng 10 test minh họa AI. Phần 1 trong bản này do AI hỗ trợ, chỉ dùng để đối chiếu.
